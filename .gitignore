@@ -16,10 +16,8 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 
-# Data files (potentially large)
-data/images/
-data/output/*.csv
-data/output/*.json
+# Data files
+data/
 
 # Temp files from Claude
 tmpclaude-*/
